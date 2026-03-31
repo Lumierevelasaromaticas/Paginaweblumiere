@@ -1,0 +1,263 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lumière</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+font-family:Poppins;
+background:#fdf6f3;
+text-align:center;
+}
+
+/* HERO */
+.hero{
+padding:80px 20px;
+background:#fff0f5;
+}
+
+.hero h1{
+font-family:'Playfair Display';
+font-size:55px;
+color:#d8a7b1;
+margin:0;
+}
+
+.hero h2{
+font-size:30px;
+margin:10px 0;
+}
+
+.hero p{
+font-size:18px;
+color:#666;
+}
+
+.fragancias{
+font-size:18px;
+margin-top:10px;
+}
+
+/* GRID */
+.grid{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+margin-top:20px;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:15px;
+width:200px;
+cursor:pointer;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.btn{
+background:#d8a7b1;
+color:white;
+border:none;
+padding:8px;
+border-radius:10px;
+margin-top:5px;
+}
+
+.detalle{
+display:none;
+padding:50px 20px;
+}
+
+.volver{
+margin:20px;
+cursor:pointer;
+color:#d8a7b1;
+font-weight:bold;
+}
+
+/* WHATSAPP */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#e8b4bc;
+color:white;
+padding:15px;
+border-radius:50%;
+text-decoration:none;
+font-size:20px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+
+<body>
+
+<!-- INICIO -->
+<section id="inicio" class="hero">
+<h1>Lumière</h1>
+<h2>Luz de Jesús ✨</h2>
+<p>Jesús, amamos tu luz</p>
+
+<div class="fragancias">
+Coco & Naranja • Cedro & Limón • Mango & Naranja • Peonía Rosa
+</div>
+
+<h2 style="margin-top:40px;">Colección</h2>
+
+<div class="grid">
+
+<div class="card" onclick="mostrar('bambu')">
+<img src="https://images.unsplash.com/photo-1600180758890-6b94519a8ba6">
+<p>Bambú</p>
+</div>
+
+<div class="card" onclick="mostrar('concreto')">
+<img src="https://images.unsplash.com/photo-1590086782792-42dd2350140d">
+<p>Concreto</p>
+</div>
+
+<div class="card" onclick="mostrar('moldes')">
+<img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b">
+<p>Moldes</p>
+</div>
+
+<div class="card" onclick="mostrar('set')">
+<img src="https://images.unsplash.com/photo-1610701596061-2ecf227e85b2">
+<p>Set moldes</p>
+</div>
+
+<div class="card" onclick="mostrar('ramos')">
+<img src="https://images.unsplash.com/photo-1603575448360-153f093fd0bb">
+<p>Ramos</p>
+</div>
+
+<div class="card" onclick="mostrar('recordatorios')">
+<img src="https://images.unsplash.com/photo-1612197529324-8c2f7db1d0f4">
+<p>Recordatorios</p>
+</div>
+
+</div>
+</section>
+
+<!--Velas en bambu -->
+<section class="detalle" id="bambu">
+<div class="volver" onclick="volver()">← Volver</div>
+<h2>Velas en bambú</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1600180758890-6b94519a8ba6"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1612197529324-8c2f7db1d0f4"><button class="btn">Comprar</button></div>
+</div>
+</section>
+
+<!-- Velas en concreto -->
+<section class="detalle" id="concreto">
+<div class="volver" onclick="volver()">← Volver</div>
+<h2>Velas en concreto</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1590086782792-42dd2350140d"><button class="btn">Comprar</button></div>
+</div>
+</section>
+
+<!-- Moldes por unidad -->
+<section class="detalle" id="moldes">
+<div class="volver" onclick="volver()">← Volver</div>
+<h2>Moldes por unidad</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"><button class="btn">Comprar</button></div>
+</div>
+</section>
+
+<!-- Set de moldes -->
+<section class="detalle" id="set">
+<div class="volver" onclick="volver()">← Volver</div>
+<h2>Set de moldes</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1610701596061-2ecf227e85b2"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1610701596061-2ecf227e85b2"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1610701596061-2ecf227e85b2"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1610701596061-2ecf227e85b2"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1610701596061-2ecf227e85b2"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1610701596061-2ecf227e85b2"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1610701596061-2ecf227e85b2"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1610701596061-2ecf227e85b2"><button class="btn">Comprar</button></div>
+</div>
+</section>
+
+<!-- Ramos -->
+<section class="detalle" id="ramos">
+<div class="volver" onclick="volver()">← Volver</div>
+<h2>Ramos</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1603575448360-153f093fd0bb"><button class="btn">Comprar</button></div>
+</div>
+</section>
+
+<!-- Recordatorios -->
+<section class="detalle" id="recordatorios">
+<div class="volver" onclick="volver()">← Volver</div>
+<h2>Recordatorios</h2>
+<div class="grid">
+
+<!-- 14 -->
+<div class="card"><img src="https://images.unsplash.com/photo-1612197529324-8c2f7db1d0f4"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1612197529324-8c2f7db1d0f4"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1612197529324-8c2f7db1d0f4"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1612197529324-8c2f7db1d0f4"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1612197529324-8c2f7db1d0f4"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1612197529324-8c2f7db1d0f4"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1612197529324-8c2f7db1d0f4"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1612197529324-8c2f7db1d0f4"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1612197529324-8c2f7db1d0f4"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1612197529324-8c2f7db1d0f4"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1612197529324-8c2f7db1d0f4"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1612197529324-8c2f7db1d0f4"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1612197529324-8c2f7db1d0f4"><button class="btn">Comprar</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1612197529324-8c2f7db1d0f4"><button class="btn">Comprar</button></div>
+
+</div>
+</section>
+
+<!-- BOTÓN WHATSAPP -->
+<a href="https://wa.me/573167927990?text=Hola%20quiero%20informaci%C3%B3n%20sobre%20Lumi%C3%A8re%20%E2%9C%A8" class="whatsapp">💬</a>
+
+<!-- FOOTER -->
+<footer style="margin-top:40px;padding:20px;color:#777;font-size:14px;">
+© 2026 Lumière - Hecho con amor, fe y propósito 🤍
+</footer>
+
+<script>
+function mostrar(id){
+document.getElementById("inicio").style.display="none";
+document.querySelectorAll(".detalle").forEach(s=>s.style.display="none");
+document.getElementById(id).style.display="block";
+window.scrollTo(0,0);
+}
+
+function volver(){
+document.getElementById("inicio").style.display="block";
+document.querySelectorAll(".detalle").forEach(s=>s.style.display="none");
+}
+</script>
+
+</body>
+</html>
+
+
